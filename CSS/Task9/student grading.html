@@ -33,14 +33,14 @@
 
         function calculateGrade() {
 
-            // Store student name and marks
+           
             let name = document.getElementById("name").value;
 
             let marks = Number(
                 document.getElementById("marks").value
             );
 
-            // Validate input
+            
             if (name.trim() == "" ||
                 document.getElementById("marks").value == "" ||
                 marks < 0 || marks > 100) {
@@ -51,7 +51,7 @@
                 return;
             }
 
-            // Calculate grade using if-else-if
+            
             let grade;
 
             if (marks >= 90) {
@@ -73,7 +73,7 @@
                 grade = "Fail";
             }
 
-            // Display result using DOM
+           
             document.getElementById("result").innerHTML =
                 "<h2>Student Result</h2>" +
                 "<p>Student Name: " + name + "</p>" +

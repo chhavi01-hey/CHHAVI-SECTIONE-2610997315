@@ -4,7 +4,7 @@
     <title>Student Academic Performance Dashboard</title>
 
     <style>
-        /* Element Selector */
+        
         body {
             font-family: Arial, sans-serif;
             background-color: #eef2f7;
@@ -18,7 +18,7 @@
             padding: 15px;
         }
 
-        /* ID Selector */
+       
         #dashboard {
             background-color: white;
             width: 80%;
@@ -28,7 +28,7 @@
             border-radius: 12px;
         }
 
-        /* Class Selector */
+        
         .section {
             background-color: #f4f7fb;
             padding: 15px;
@@ -54,7 +54,7 @@
             width: auto;
         }
 
-        /* Flexbox */
+       
         .flex-container {
             display: flex;
             flex-wrap: wrap;
@@ -76,7 +76,7 @@
             margin-top: 15px;
         }
 
-        /* Hover Effect */
+       
         button:hover {
             background-color: #438eae;
         }
@@ -196,10 +196,10 @@
 
     <script>
 
-        // Welcome Message
+       
         alert("Welcome to Student Academic Performance Dashboard!");
 
-        // Validate Marks
+       
         let markInputs = document.querySelectorAll(
             "#m1, #m2, #m3"
         );
@@ -224,13 +224,13 @@
 
         });
 
-        // Form Submission
+       
         document.getElementById("studentForm")
         .addEventListener("submit", function(event) {
 
             event.preventDefault();
 
-            // Accept student name using prompt()
+           
             let studentName = prompt("Please enter your name:");
 
             if (studentName === null ||
@@ -240,7 +240,7 @@
 
             }
 
-            // Confirm calculation
+            
             let choice = confirm(
                 "Do you want to calculate your academic performance?"
             );
@@ -249,7 +249,7 @@
                 return;
             }
 
-            // Store student details in variables
+           
             let studentId =
                 document.getElementById("studentId").value;
 
@@ -261,7 +261,7 @@
                     'input[name="gender"]:checked'
                 ).value;
 
-            // Store selected subjects
+            
             let subjects = document.querySelectorAll(
                 'input[name="subject"]:checked'
             );
@@ -278,12 +278,12 @@
                 return;
             }
 
-            // Store marks
+            
             let m1 = Number(document.getElementById("m1").value);
             let m2 = Number(document.getElementById("m2").value);
             let m3 = Number(document.getElementById("m3").value);
 
-            // Validate marks using comparison and logical operators
+      
             if (m1 < 0 || m1 > 100 ||
                 m2 < 0 || m2 > 100 ||
                 m3 < 0 || m3 > 100) {
@@ -294,15 +294,14 @@
                 return;
             }
 
-            // Arithmetic Operators
             let total = m1 + m2 + m3;
 
             let average = total / 3;
 
-            // Check whether student passed all subjects
+           
             let passed = (m1 >= 40 && m2 >= 40 && m3 >= 40);
 
-            // Calculate Grade using if-else-if
+            
             let grade;
 
             if (average >= 90) {
@@ -324,12 +323,12 @@
                 grade = "Fail";
             }
 
-            // Ternary Operator
+            
             let eligibility = passed
                 ? "Eligible for Next Semester"
                 : "Not Eligible for Next Semester";
 
-            // Display Results using DOM
+            
             document.getElementById("result").innerHTML = `
 
                 <h2>Academic Performance Result</h2>

@@ -7,8 +7,8 @@ body {
 
 /* Header Section */
 header {
-    background-color: #222;
-    color: white;
+    background-color: #ae08b4;
+    color:azure;
     padding: 20px;
     display: flex;
     justify-content: space-between;
@@ -30,7 +30,7 @@ button {
 
 /* Navigation Section */
 nav {
-    background-color: #444;
+    background-color: #db2c72;
     display: flex;
     justify-content: center;
     gap: 30px;
